@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Дневник тренера</title>
+<meta name="claude:search" content="Мобильный дневник персонального тренера: список клиенток, запись тренировок по подходам с весом и повторами, несколько клиенток параллельно со своими таймерами отдыха, подсказки с прошлого раза, абонементы, замеры тела и графики прогресса. Сливовая шапка, коралловые акценты, интерфейс в духе приложений для iPhone. Похоже на журнал тренировок или workout log для тренера.">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Тренер">
+<meta name="theme-color" content="#2a1233">
+<meta name="format-detection" content="telephone=no">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Unbounded:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app">
+  <main id="main"><section class="band"><h1>Дневник тренера</h1><div class="kick">Загрузка…</div></section></main>
+  <nav id="nav" aria-label="Разделы"></nav>
+</div>
+<div id="rest" class="rest" hidden><b>Отдых</b><button data-act="rest30">+30 с</button><button data-act="restStop" aria-label="Закрыть таймер">✕</button><i></i></div>
+<div id="toast" role="status" aria-live="polite"></div>
+<div id="sheet" hidden></div>
+<script src="app.js"></script>
+</body>
+</html>
